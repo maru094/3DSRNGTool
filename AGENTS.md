@@ -66,7 +66,9 @@
 - **回帰**: 最小幅=1・ソートOFF のとき、改造前と検索結果（行の内容と順序）が完全一致
 - **既知クラスタ（Ultra Moon、TSV 2890）**:
   - Seed `364454FF`: テッカグヤのクラスタ 2597–2625 → ClusterWidth = **29**
-  - エンテイのクラスタ 220582–220638 → ClusterWidth = **57**
+    - 条件: Stationary / カテゴリ `UB (First Encounter)` / ShinyCharm ON / ShinyOnly ON / Timedelay 1170 / Frame 478–3000
+  - Seed `031359D1`: エンテイのクラスタ 220582–220638 → ClusterWidth = **57**
+    - 条件: Stationary / カテゴリ `Johto Legendary` / ShinyCharm ON / ShinyOnly ON / Timedelay 156（種族既定）/ Frame_min 478 / Frame_max 220700
   - ※ v1.0.6 の遅延計算修正で表示が変わる場合は、まず素の v1.0.6 での表示を基準点として記録し、それとの差分で報告する
 - **フィルター**: 最小幅=8 で幅8未満が消えること、最小幅=30 で幅29のクラスタが消えること
 - **(a) の確認**: 再起動後に Frame_max が保持されること、リセットで 500,000 に戻ること

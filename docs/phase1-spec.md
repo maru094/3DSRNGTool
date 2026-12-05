@@ -121,7 +121,9 @@ USUM の色違い伝説の乱数調整で有効だった戦術「計算範囲を
 
 ### テストベクタ（Ultra Moon、TSV 2890）
 - Seed `364454FF`: テッカグヤのクラスタ **2597–2625 → ClusterWidth = 29**
-- エンテイのクラスタ **220582–220638 → ClusterWidth = 57**
+  - 条件: Stationary / カテゴリ `UB (First Encounter)` / ShinyCharm ON / ShinyOnly ON / Timedelay 1170 / Frame 478–3000
+- Seed `031359D1`: エンテイのクラスタ **220582–220638 → ClusterWidth = 57**
+  - 条件: Stationary / カテゴリ `Johto Legendary` / ShinyCharm ON / ShinyOnly ON / Timedelay 156（種族既定）/ Frame_min 478 / Frame_max 220700
 
 ### 確認観点
 - (a) 再起動後に Frame_max が保持される／リセットで 500,000 に戻る
