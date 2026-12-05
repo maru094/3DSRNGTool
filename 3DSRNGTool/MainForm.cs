@@ -1696,6 +1696,37 @@ namespace Pk3DSRNGTool
         #endregion
 
         #region Start Calculation
+        private void CalculateClusterWidths()
+        {
+            foreach (var frame in Frames)
+                frame.ClusterWidth = 0;
+
+            var shinyFrames = Frames.Where(frame => frame.rt.Shiny)
+                                    .Select(frame => frame.FrameNum)
+                                    .Distinct()
+                                    .OrderBy(frameNum => frameNum)
+                                    .ToList();
+
+            var widths = new Dictionary<int, int>();
+            int start = 0;
+            while (start < shinyFrames.Count)
+            {
+                int end = start;
+                while (end + 1 < shinyFrames.Count && shinyFrames[end + 1] - shinyFrames[end] == 1)
+                    end++;
+                int width = end - start + 1;
+                for (int i = start; i <= end; i++)
+                    widths[shinyFrames[i]] = width;
+                start = end + 1;
+            }
+
+            foreach (var frame in Frames)
+            {
+                if (frame.rt.Shiny && widths.TryGetValue(frame.FrameNum, out int width))
+                    frame.ClusterWidth = width;
+            }
+        }
+
         private void AdjustDGVColumns()
         {
             if (Method == 4)
@@ -1709,6 +1740,7 @@ namespace Pk3DSRNGTool
                 if (IDFrames.Count > 0) DGV_ID.FirstDisplayedScrollingRowIndex = 0;
                 return;
             }
+            dgv_cluster.Visible = true;
             dgv_synced.Visible = Method < 3 && FormPM.Syncable && !IsEvent;
             dgv_gender.Visible =
             dgv_nature.Visible = !IsTransporter;
@@ -1768,6 +1800,8 @@ namespace Pk3DSRNGTool
                     Search6();
                 else
                     Search7();
+                if (Method != 4)
+                    CalculateClusterWidths();
                 AdjustDGVColumns();
             }
             RNGPool.Clear();

@@ -52,6 +52,7 @@
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle21 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle22 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle23 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle24 = new System.Windows.Forms.DataGridViewCellStyle();
             Pk3DSRNGTool.Controls.CheckBoxProperties checkBoxProperties1 = new Pk3DSRNGTool.Controls.CheckBoxProperties();
             Pk3DSRNGTool.Controls.CheckBoxProperties checkBoxProperties2 = new Pk3DSRNGTool.Controls.CheckBoxProperties();
             Pk3DSRNGTool.Controls.CheckBoxProperties checkBoxProperties3 = new Pk3DSRNGTool.Controls.CheckBoxProperties();
@@ -95,6 +96,7 @@
             this.dgv_state = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dgv_time = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dgv_tinystate = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgv_cluster = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.DGVMS = new System.Windows.Forms.ContextMenuStrip(this.components);
             this.SetAsTarget = new System.Windows.Forms.ToolStripMenuItem();
             this.SetAsCurrent = new System.Windows.Forms.ToolStripMenuItem();
@@ -664,7 +666,8 @@
             this.dgv_EC,
             this.dgv_state,
             this.dgv_time,
-            this.dgv_tinystate});
+            this.dgv_tinystate,
+            this.dgv_cluster});
             this.DGV.ContextMenuStrip = this.DGVMS;
             dataGridViewCellStyle14.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle14.BackColor = System.Drawing.SystemColors.Window;
@@ -969,6 +972,16 @@
             this.dgv_tinystate.Name = "dgv_tinystate";
             this.dgv_tinystate.Visible = false;
             this.dgv_tinystate.Width = 260;
+            // 
+            // dgv_cluster
+            // 
+            this.dgv_cluster.DataPropertyName = "ClusterWidth";
+            dataGridViewCellStyle24.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
+            this.dgv_cluster.DefaultCellStyle = dataGridViewCellStyle24;
+            this.dgv_cluster.HeaderText = "ClusterWidth";
+            this.dgv_cluster.Name = "dgv_cluster";
+            this.dgv_cluster.Visible = false;
+            this.dgv_cluster.Width = 60;
             // 
             // DGVMS
             // 
@@ -5849,6 +5862,7 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn dgv_state;
         private System.Windows.Forms.DataGridViewTextBoxColumn dgv_time;
         private System.Windows.Forms.DataGridViewTextBoxColumn dgv_tinystate;
+        private System.Windows.Forms.DataGridViewTextBoxColumn dgv_cluster;
         private System.Windows.Forms.CheckBox CB_NavUnown;
         private System.Windows.Forms.CheckBox CB_ForcedShiny;
         private System.Windows.Forms.CheckBox CB_NavHA;

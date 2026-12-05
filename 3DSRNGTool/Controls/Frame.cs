@@ -70,5 +70,6 @@ namespace Pk3DSRNGTool
         public string TinyState => (_tinystate ?? (rt as ResultE7)?.Status)?.ToString() ?? string.Empty;
         public string RealTime => realtime > -1 ? FuncUtil.Convert2timestr(realtime / 60.0) : string.Empty;
         public int Frame0 { get; set; } // Double Input Case
+        public int ClusterWidth { get; set; }
     }
 }
