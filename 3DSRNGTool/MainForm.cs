@@ -1727,6 +1727,18 @@ namespace Pk3DSRNGTool
             }
         }
 
+        private void FilterAndSortClusters()
+        {
+            int minWidth = (int)MinClusterWidth.Value;
+            if (minWidth > 1)
+                Frames = Frames.Where(frame => frame.rt.Shiny && frame.ClusterWidth >= minWidth).ToList();
+
+            if (SortClusterWidth.Checked)
+                Frames = Frames.OrderByDescending(frame => frame.ClusterWidth)
+                               .ThenBy(frame => frame.FrameNum)
+                               .ToList();
+        }
+
         private void AdjustDGVColumns()
         {
             if (Method == 4)
@@ -1801,7 +1813,10 @@ namespace Pk3DSRNGTool
                 else
                     Search7();
                 if (Method != 4)
+                {
                     CalculateClusterWidths();
+                    FilterAndSortClusters();
+                }
                 AdjustDGVColumns();
             }
             RNGPool.Clear();

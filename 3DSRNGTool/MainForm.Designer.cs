@@ -356,6 +356,9 @@
             this.SquareShinyOnly = new System.Windows.Forms.CheckBox();
             this.ShinyRemind = new System.Windows.Forms.CheckBox();
             this.Filter_Lv = new System.Windows.Forms.NumericUpDown();
+            this.MinClusterWidth = new System.Windows.Forms.NumericUpDown();
+            this.SortClusterWidth = new System.Windows.Forms.CheckBox();
+            this.L_MinClusterWidth = new System.Windows.Forms.Label();
             this.L_S = new System.Windows.Forms.Label();
             this.L_C = new System.Windows.Forms.Label();
             this.L_B = new System.Windows.Forms.Label();
@@ -525,6 +528,7 @@
             this.EnctrPanel.SuspendLayout();
             this.Filters.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.Filter_Lv)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.MinClusterWidth)).BeginInit();
             this.IVPanel.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.PerfectIVs)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.ivmin0)).BeginInit();
@@ -4076,6 +4080,9 @@
             this.Filters.Controls.Add(this.StatPanel);
             this.Filters.Controls.Add(this.BlinkFOnly);
             this.Filters.Controls.Add(this.SafeFOnly);
+            this.Filters.Controls.Add(this.MinClusterWidth);
+            this.Filters.Controls.Add(this.SortClusterWidth);
+            this.Filters.Controls.Add(this.L_MinClusterWidth);
             this.Filters.Location = new System.Drawing.Point(417, 6);
             this.Filters.Name = "Filters";
             this.Filters.Size = new System.Drawing.Size(393, 273);
@@ -4113,6 +4120,48 @@
             this.Filter_Lv.Name = "Filter_Lv";
             this.Filter_Lv.Size = new System.Drawing.Size(44, 22);
             this.Filter_Lv.TabIndex = 67;
+            // 
+            // MinClusterWidth
+            // 
+            this.MinClusterWidth.Font = new System.Drawing.Font("Consolas", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.MinClusterWidth.Location = new System.Drawing.Point(328, 44);
+            this.MinClusterWidth.Maximum = new decimal(new int[] {
+            100000,
+            0,
+            0,
+            0});
+            this.MinClusterWidth.Minimum = new decimal(new int[] {
+            1,
+            0,
+            0,
+            0});
+            this.MinClusterWidth.Name = "MinClusterWidth";
+            this.MinClusterWidth.Size = new System.Drawing.Size(52, 22);
+            this.MinClusterWidth.TabIndex = 104;
+            this.MinClusterWidth.Value = new decimal(new int[] {
+            1,
+            0,
+            0,
+            0});
+            // 
+            // SortClusterWidth
+            // 
+            this.SortClusterWidth.AutoSize = true;
+            this.SortClusterWidth.Location = new System.Drawing.Point(270, 67);
+            this.SortClusterWidth.Name = "SortClusterWidth";
+            this.SortClusterWidth.Size = new System.Drawing.Size(91, 17);
+            this.SortClusterWidth.TabIndex = 105;
+            this.SortClusterWidth.Text = "Sort by width";
+            this.SortClusterWidth.UseVisualStyleBackColor = true;
+            // 
+            // L_MinClusterWidth
+            // 
+            this.L_MinClusterWidth.AutoSize = true;
+            this.L_MinClusterWidth.Location = new System.Drawing.Point(270, 47);
+            this.L_MinClusterWidth.Name = "L_MinClusterWidth";
+            this.L_MinClusterWidth.Size = new System.Drawing.Size(55, 13);
+            this.L_MinClusterWidth.TabIndex = 103;
+            this.L_MinClusterWidth.Text = "Min width";
             // 
             // L_S
             // 
@@ -5439,6 +5488,7 @@
             this.Filters.ResumeLayout(false);
             this.Filters.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.Filter_Lv)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.MinClusterWidth)).EndInit();
             this.IVPanel.ResumeLayout(false);
             this.IVPanel.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.PerfectIVs)).EndInit();
@@ -5704,6 +5754,9 @@
         private System.Windows.Forms.Label L_Lv_S;
         private System.Windows.Forms.Label L_Ability;
         private System.Windows.Forms.NumericUpDown Filter_Lv;
+        private System.Windows.Forms.NumericUpDown MinClusterWidth;
+        private System.Windows.Forms.CheckBox SortClusterWidth;
+        private System.Windows.Forms.Label L_MinClusterWidth;
         private System.Windows.Forms.ComboBox Ability;
         private System.Windows.Forms.CheckBox IgnoreFilters;
         private System.Windows.Forms.CheckBox ShinyOnly;
