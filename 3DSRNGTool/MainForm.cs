@@ -133,6 +133,7 @@ namespace Pk3DSRNGTool
 
             ByIVs.Checked = true;
             B_ResetFrame_Click(null, null);
+            Frame_max.Value = Properties.Settings.Default.Frame_max;
             Advanced_CheckedChanged(null, null);
 
             if (Properties.Settings.Default.OpenGen7Tool)
@@ -150,6 +151,12 @@ namespace Pk3DSRNGTool
         {
             Properties.Settings.Default.Save();
             ntrhelper?.B_Disconnect_Click(null, null);
+        }
+
+        private void MainForm_FormClosing(object sender, FormClosingEventArgs e)
+        {
+            Properties.Settings.Default.Frame_max = (int)Frame_max.Value;
+            Properties.Settings.Default.Save();
         }
 
         private void SetLocations()
@@ -878,7 +885,7 @@ namespace Pk3DSRNGTool
         {
             Frame_min.Value = FuncUtil.getstartingframe(Gameversion.SelectedIndex, MainRNGEgg.Checked ? 0 : Method);
             TargetFrame.Value = 5000;
-            Frame_max.Value = 50000;
+            Frame_max.Value = 500000;
             TimeSpan.Value = 3600;
             if (0 == Method || Method == 2)
                 Poke_SelectedIndexChanged(null, null);
@@ -1738,6 +1745,9 @@ namespace Pk3DSRNGTool
 
         private void Search_Click(object sender, EventArgs e)
         {
+            Properties.Settings.Default.Frame_max = (int)Frame_max.Value;
+            Properties.Settings.Default.Save();
+
             if (ivmin0.Value > ivmax0.Value)
                 Error(SETTINGERROR_STR[lindex] + L_H.Text);
             else if (ivmin1.Value > ivmax1.Value)

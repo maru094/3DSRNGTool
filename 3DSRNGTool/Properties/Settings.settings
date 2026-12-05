@@ -62,5 +62,8 @@
     <Setting Name="TRV" Type="System.Byte" Scope="User">
       <Value Profile="(Default)">0</Value>
     </Setting>
+    <Setting Name="Frame_max" Type="System.Int32" Scope="User">
+      <Value Profile="(Default)">500000</Value>
+    </Setting>
   </Settings>
 </SettingsFile>

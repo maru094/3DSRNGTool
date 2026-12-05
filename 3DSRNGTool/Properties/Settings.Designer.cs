@@ -262,5 +262,17 @@ namespace Pk3DSRNGTool.Properties {
                 this["TRV"] = value;
             }
         }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("500000")]
+        public int Frame_max {
+            get {
+                return ((int)(this["Frame_max"]));
+            }
+            set {
+                this["Frame_max"] = value;
+            }
+        }
     }
 }
