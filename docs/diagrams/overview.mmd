@@ -1,0 +1,20 @@
+flowchart TD
+    A["Search_Click<br/>MainForm.cs:1739"] --> B{"世代"}
+    B -->|Gen6| C["Search6()<br/>MainForm_Core.cs:13"]
+    B -->|Gen7| D["Search7()<br/>MainForm_Core.cs:202"]
+    C --> C1["Normal / Timeline / Horde / Egg / ID"]
+    D --> D1["Normal / AroundTarget / Timeline / TimelineLeap / Egg / ID"]
+    C1 --> E["getsetting(rng)<br/>MainForm.cs:1230<br/>Framesクリア / filter / igenerator / RNGPool.CreateBuffer"]
+    D1 --> E
+    E --> F["ループ min..max<br/>MainForm_Core.cs"]
+    F --> G["RNGPool.AddNext<br/>RNGPool.cs:78"]
+    G --> H["RNGPool.Generate6/7/Egg7<br/>RNGPool.cs:97-122"]
+    H --> I["IGenerator.Generate()<br/>各Stationary/Wild/Egg"]
+    I --> J["EC/PID/PSV/Shiny/IV/Nature/Ability/Gender<br/>RNGResult.cs:8 / 生成器"]
+    J --> K{"filter.CheckResult<br/>RNGFilters.cs:65"}
+    K -->|不一致| F
+    K -->|一致| L["Frames.Add(new Frame(...))"]
+    L --> F
+    F -->|検索終了| M["AdjustDGVColumns<br/>MainForm.cs:1692"]
+    M --> N["DGV.DataSource = Frames<br/>MainForm.cs:1733"]
+    N --> O["DGV_CellFormatting<br/>色・IV装飾<br/>MainForm.cs:1768"]

@@ -1,0 +1,15 @@
+flowchart LR
+    EC["EC生成"] --> PID["PID生成"]
+    PID --> PSV["PSV = ((PID>>16)^(PID&0xFFFF))>>4"]
+    PSV --> Shiny{"PSV == TSV?"}
+    Shiny -->|Yes| S["Shiny=true<br/>PRV==TRVならSquareShiny"]
+    Shiny -->|No| NS["Shiny=false"]
+    PID --> IV["IVs"]
+    PID --> N["Nature"]
+    PID --> AB["Ability / Gender"]
+    S --> F["RNGFilters.CheckResult"]
+    NS --> F
+    IV --> F
+    N --> F
+    AB --> F
+    F --> R["FrameとしてFramesへ"]

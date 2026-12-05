@@ -1,0 +1,26 @@
+sequenceDiagram
+    autonumber
+    participant UI as MainForm
+    participant Core as Search6/Search7
+    participant Pool as RNGPool
+    participant Gen as IGenerator
+    participant Filter as RNGFilters
+    participant DGV as DataGridView
+
+    UI->>Core: Search_Click → Search6/7
+    Core->>Core: getsetting()
+    Core->>Pool: CreateBuffer(rng)
+    loop Frame Range
+        Core->>Pool: AddNext(rng)
+        Core->>Pool: Generate6/7/Egg7
+        Pool->>Gen: Generate()
+        Gen-->>Pool: RNGResult(IV/Nature/PID/PSV)
+        Pool-->>Core: RNGResult
+        Core->>Filter: CheckResult(result)
+        alt フィルター通過
+            Core->>Core: Frames.Add(Frame)
+        end
+    end
+    Core-->>UI: 検索完了
+    UI->>DGV: AdjustDGVColumns / DataSource=Frames
+    DGV->>DGV: CellFormatting(色・IV装飾)
