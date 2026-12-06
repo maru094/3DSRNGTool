@@ -566,7 +566,7 @@
             // 
             this.Advanced.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.Advanced.AutoSize = true;
-            this.Advanced.Location = new System.Drawing.Point(1011, 15);
+            this.Advanced.Location = new System.Drawing.Point(1107, 15);
             this.Advanced.Name = "Advanced";
             this.Advanced.Size = new System.Drawing.Size(74, 17);
             this.Advanced.TabIndex = 86;
@@ -578,7 +578,7 @@
             // 
             this.ShinyCharm.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.ShinyCharm.AutoSize = true;
-            this.ShinyCharm.Location = new System.Drawing.Point(936, 15);
+            this.ShinyCharm.Location = new System.Drawing.Point(1032, 15);
             this.ShinyCharm.Name = "ShinyCharm";
             this.ShinyCharm.Size = new System.Drawing.Size(74, 17);
             this.ShinyCharm.TabIndex = 85;
@@ -590,7 +590,7 @@
             // 
             this.L_TSV.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.L_TSV.AutoSize = true;
-            this.L_TSV.Location = new System.Drawing.Point(784, 17);
+            this.L_TSV.Location = new System.Drawing.Point(880, 17);
             this.L_TSV.Name = "L_TSV";
             this.L_TSV.Size = new System.Drawing.Size(28, 13);
             this.L_TSV.TabIndex = 84;
@@ -600,7 +600,7 @@
             // 
             this.L_Seed.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.L_Seed.AutoSize = true;
-            this.L_Seed.Location = new System.Drawing.Point(682, 17);
+            this.L_Seed.Location = new System.Drawing.Point(778, 17);
             this.L_Seed.Name = "L_Seed";
             this.L_Seed.Size = new System.Drawing.Size(32, 13);
             this.L_Seed.TabIndex = 83;
@@ -610,7 +610,7 @@
             // 
             this.TSV.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.TSV.Font = new System.Drawing.Font("Consolas", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.TSV.Location = new System.Drawing.Point(814, 12);
+            this.TSV.Location = new System.Drawing.Point(910, 12);
             this.TSV.Maximum = new decimal(new int[] {
             4095,
             0,
@@ -696,7 +696,7 @@
             this.DGV.RowHeadersWidthSizeMode = System.Windows.Forms.DataGridViewRowHeadersWidthSizeMode.DisableResizing;
             this.DGV.RowTemplate.Height = 21;
             this.DGV.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.DGV.Size = new System.Drawing.Size(1081, 264);
+            this.DGV.Size = new System.Drawing.Size(1177, 264);
             this.DGV.TabIndex = 89;
             this.DGV.VirtualMode = true;
             this.DGV.CellMouseEnter += new System.Windows.Forms.DataGridViewCellEventHandler(this.DGV_CellMouseEnter);
@@ -881,7 +881,7 @@
             this.dgv_form.DataPropertyName = "Forme";
             this.dgv_form.HeaderText = "形态";
             this.dgv_form.Name = "dgv_form";
-            this.dgv_form.Width = 40;
+            this.dgv_form.Width = 46;
             // 
             // dgv_ball
             // 
@@ -946,7 +946,7 @@
             this.dgv_EC.DefaultCellStyle = dataGridViewCellStyle10;
             this.dgv_EC.HeaderText = "加密常数";
             this.dgv_EC.Name = "dgv_EC";
-            this.dgv_EC.Width = 65;
+            this.dgv_EC.Width = 77;
             // 
             // dgv_state
             // 
@@ -1056,7 +1056,7 @@
             "Moon",
             "Ultra Sun",
             "Ultra Moon"});
-            this.Gameversion.Location = new System.Drawing.Point(601, 13);
+            this.Gameversion.Location = new System.Drawing.Point(697, 13);
             this.Gameversion.Name = "Gameversion";
             this.Gameversion.Size = new System.Drawing.Size(78, 21);
             this.Gameversion.TabIndex = 91;
@@ -1066,7 +1066,7 @@
             // 
             this.L_GameVersion.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.L_GameVersion.AutoSize = true;
-            this.L_GameVersion.Location = new System.Drawing.Point(528, 17);
+            this.L_GameVersion.Location = new System.Drawing.Point(624, 17);
             this.L_GameVersion.Name = "L_GameVersion";
             this.L_GameVersion.Size = new System.Drawing.Size(55, 13);
             this.L_GameVersion.TabIndex = 90;
@@ -1097,7 +1097,7 @@
             this.DGV_ID.RowHeadersWidth = 18;
             this.DGV_ID.RowHeadersWidthSizeMode = System.Windows.Forms.DataGridViewRowHeadersWidthSizeMode.DisableResizing;
             this.DGV_ID.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.DGV_ID.Size = new System.Drawing.Size(1081, 264);
+            this.DGV_ID.Size = new System.Drawing.Size(1177, 264);
             this.DGV_ID.TabIndex = 92;
             this.DGV_ID.VirtualMode = true;
             this.DGV_ID.DragDrop += new System.Windows.Forms.DragEventHandler(this.DragDropWC);
@@ -1331,7 +1331,7 @@
             this.TP_IDRNG.Location = new System.Drawing.Point(4, 22);
             this.TP_IDRNG.Name = "TP_IDRNG";
             this.TP_IDRNG.Padding = new System.Windows.Forms.Padding(3);
-            this.TP_IDRNG.Size = new System.Drawing.Size(1075, 538);
+            this.TP_IDRNG.Size = new System.Drawing.Size(1171, 538);
             this.TP_IDRNG.TabIndex = 4;
             this.TP_IDRNG.Text = "ID乱数";
             this.TP_IDRNG.UseVisualStyleBackColor = true;
@@ -1364,6 +1364,7 @@
             // 
             this.L_ClkCorrection.AutoSize = true;
             this.L_ClkCorrection.Location = new System.Drawing.Point(19, 41);
+            this.L_ClkCorrection.MinimumSize = new System.Drawing.Size(55, 0);
             this.L_ClkCorrection.Name = "L_ClkCorrection";
             this.L_ClkCorrection.Size = new System.Drawing.Size(55, 13);
             this.L_ClkCorrection.TabIndex = 87;
@@ -1576,7 +1577,7 @@
             this.TP_EggRNG.Location = new System.Drawing.Point(4, 22);
             this.TP_EggRNG.Name = "TP_EggRNG";
             this.TP_EggRNG.Padding = new System.Windows.Forms.Padding(3);
-            this.TP_EggRNG.Size = new System.Drawing.Size(1075, 538);
+            this.TP_EggRNG.Size = new System.Drawing.Size(1171, 538);
             this.TP_EggRNG.TabIndex = 3;
             this.TP_EggRNG.Text = "孵化乱数";
             this.TP_EggRNG.UseVisualStyleBackColor = true;
@@ -2267,7 +2268,7 @@
             this.TP_WildRNG.Location = new System.Drawing.Point(4, 22);
             this.TP_WildRNG.Name = "TP_WildRNG";
             this.TP_WildRNG.Padding = new System.Windows.Forms.Padding(3);
-            this.TP_WildRNG.Size = new System.Drawing.Size(1075, 538);
+            this.TP_WildRNG.Size = new System.Drawing.Size(1171, 538);
             this.TP_WildRNG.TabIndex = 2;
             this.TP_WildRNG.Text = "野生乱数";
             this.TP_WildRNG.UseVisualStyleBackColor = true;
@@ -2732,7 +2733,7 @@
             this.TP_EventRNG.Location = new System.Drawing.Point(4, 22);
             this.TP_EventRNG.Name = "TP_EventRNG";
             this.TP_EventRNG.Padding = new System.Windows.Forms.Padding(3);
-            this.TP_EventRNG.Size = new System.Drawing.Size(1075, 538);
+            this.TP_EventRNG.Size = new System.Drawing.Size(1171, 538);
             this.TP_EventRNG.TabIndex = 1;
             this.TP_EventRNG.Text = "配信乱数";
             this.TP_EventRNG.UseVisualStyleBackColor = true;
@@ -3220,7 +3221,7 @@
             this.TP_StationaryRNG.Location = new System.Drawing.Point(4, 22);
             this.TP_StationaryRNG.Name = "TP_StationaryRNG";
             this.TP_StationaryRNG.Padding = new System.Windows.Forms.Padding(3);
-            this.TP_StationaryRNG.Size = new System.Drawing.Size(1075, 538);
+            this.TP_StationaryRNG.Size = new System.Drawing.Size(1171, 538);
             this.TP_StationaryRNG.TabIndex = 0;
             this.TP_StationaryRNG.Text = "定点乱数";
             this.TP_StationaryRNG.UseVisualStyleBackColor = true;
@@ -3246,7 +3247,7 @@
             this.RNGInfo.Controls.Add(this.Frame_max);
             this.RNGInfo.Controls.Add(this.Frame_min);
             this.RNGInfo.Controls.Add(this.AroundTarget);
-            this.RNGInfo.Location = new System.Drawing.Point(816, 6);
+            this.RNGInfo.Location = new System.Drawing.Point(912, 6);
             this.RNGInfo.Name = "RNGInfo";
             this.RNGInfo.Size = new System.Drawing.Size(252, 273);
             this.RNGInfo.TabIndex = 91;
@@ -3460,6 +3461,7 @@
             // 
             this.L_Correction.AutoSize = true;
             this.L_Correction.Location = new System.Drawing.Point(123, 44);
+            this.L_Correction.MinimumSize = new System.Drawing.Size(33, 0);
             this.L_Correction.Name = "L_Correction";
             this.L_Correction.Size = new System.Drawing.Size(67, 13);
             this.L_Correction.TabIndex = 67;
@@ -3986,8 +3988,9 @@
             // 
             this.L_Category.AutoSize = true;
             this.L_Category.Location = new System.Drawing.Point(7, 15);
+            this.L_Category.MinimumSize = new System.Drawing.Size(33, 0);
             this.L_Category.Name = "L_Category";
-            this.L_Category.Size = new System.Drawing.Size(28, 13);
+            this.L_Category.Size = new System.Drawing.Size(33, 13);
             this.L_Category.TabIndex = 74;
             this.L_Category.Text = "分类";
             // 
@@ -4004,8 +4007,9 @@
             // 
             this.L_GenderRatio.AutoSize = true;
             this.L_GenderRatio.Location = new System.Drawing.Point(187, 54);
+            this.L_GenderRatio.MinimumSize = new System.Drawing.Size(45, 0);
             this.L_GenderRatio.Name = "L_GenderRatio";
-            this.L_GenderRatio.Size = new System.Drawing.Size(40, 13);
+            this.L_GenderRatio.Size = new System.Drawing.Size(45, 13);
             this.L_GenderRatio.TabIndex = 72;
             this.L_GenderRatio.Text = "性别比";
             // 
@@ -4085,7 +4089,7 @@
             this.Filters.Controls.Add(this.L_MinClusterWidth);
             this.Filters.Location = new System.Drawing.Point(417, 6);
             this.Filters.Name = "Filters";
-            this.Filters.Size = new System.Drawing.Size(393, 273);
+            this.Filters.Size = new System.Drawing.Size(489, 273);
             this.Filters.TabIndex = 4;
             this.Filters.TabStop = false;
             this.Filters.Text = "筛选";
@@ -4093,7 +4097,7 @@
             // SquareShinyOnly
             // 
             this.SquareShinyOnly.AutoSize = true;
-            this.SquareShinyOnly.Location = new System.Drawing.Point(363, 221);
+            this.SquareShinyOnly.Location = new System.Drawing.Point(372, 221);
             this.SquareShinyOnly.Margin = new System.Windows.Forms.Padding(0);
             this.SquareShinyOnly.Name = "SquareShinyOnly";
             this.SquareShinyOnly.Size = new System.Drawing.Size(35, 17);
@@ -4124,7 +4128,7 @@
             // MinClusterWidth
             // 
             this.MinClusterWidth.Font = new System.Drawing.Font("Consolas", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.MinClusterWidth.Location = new System.Drawing.Point(193, 230);
+            this.MinClusterWidth.Location = new System.Drawing.Point(390, 184);
             this.MinClusterWidth.Maximum = new decimal(new int[] {
             100000,
             0,
@@ -4148,7 +4152,7 @@
             // 
             this.SortClusterWidth.AutoSize = false;
             this.SortClusterWidth.Font = new System.Drawing.Font("MS UI Gothic", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.SortClusterWidth.Location = new System.Drawing.Point(193, 200);
+            this.SortClusterWidth.Location = new System.Drawing.Point(390, 150);
             this.SortClusterWidth.Name = "SortClusterWidth";
             this.SortClusterWidth.Size = new System.Drawing.Size(96, 16);
             this.SortClusterWidth.TabIndex = 105;
@@ -4158,7 +4162,7 @@
             // L_MinClusterWidth
             // 
             this.L_MinClusterWidth.AutoSize = true;
-            this.L_MinClusterWidth.Location = new System.Drawing.Point(193, 217);
+            this.L_MinClusterWidth.Location = new System.Drawing.Point(390, 168);
             this.L_MinClusterWidth.Name = "L_MinClusterWidth";
             this.L_MinClusterWidth.Size = new System.Drawing.Size(52, 13);
             this.L_MinClusterWidth.TabIndex = 103;
@@ -4167,9 +4171,10 @@
             // L_S
             // 
             this.L_S.AutoSize = true;
-            this.L_S.Location = new System.Drawing.Point(9, 239);
+            this.L_S.Location = new System.Drawing.Point(2, 239);
+            this.L_S.MinimumSize = new System.Drawing.Size(41, 0);
             this.L_S.Name = "L_S";
-            this.L_S.Size = new System.Drawing.Size(31, 13);
+            this.L_S.Size = new System.Drawing.Size(41, 13);
             this.L_S.TabIndex = 29;
             this.L_S.Text = "速度";
             // 
@@ -4242,7 +4247,7 @@
             this.IVPanel.Controls.Add(this.ivmax4);
             this.IVPanel.Controls.Add(this.ivmax3);
             this.IVPanel.Controls.Add(this.L_IVRange);
-            this.IVPanel.Location = new System.Drawing.Point(40, 36);
+            this.IVPanel.Location = new System.Drawing.Point(43, 36);
             this.IVPanel.Name = "IVPanel";
             this.IVPanel.Size = new System.Drawing.Size(147, 228);
             this.IVPanel.TabIndex = 24;
@@ -4711,8 +4716,9 @@
             // 
             this.L_gender.AutoSize = true;
             this.L_gender.Location = new System.Drawing.Point(193, 108);
+            this.L_gender.MinimumSize = new System.Drawing.Size(33, 0);
             this.L_gender.Name = "L_gender";
-            this.L_gender.Size = new System.Drawing.Size(28, 13);
+            this.L_gender.Size = new System.Drawing.Size(33, 13);
             this.L_gender.TabIndex = 39;
             this.L_gender.Text = "性别";
             // 
@@ -4973,7 +4979,7 @@
             this.RNGMethod.Location = new System.Drawing.Point(12, 33);
             this.RNGMethod.Name = "RNGMethod";
             this.RNGMethod.SelectedIndex = 0;
-            this.RNGMethod.Size = new System.Drawing.Size(1083, 564);
+            this.RNGMethod.Size = new System.Drawing.Size(1179, 564);
             this.RNGMethod.TabIndex = 5;
             this.RNGMethod.SelectedIndexChanged += new System.EventHandler(this.RNGMethod_Changed);
             this.RNGMethod.DragDrop += new System.Windows.Forms.DragEventHandler(this.DragDropWC);
@@ -4993,7 +4999,7 @@
             "Moon",
             "Ultra Sun",
             "Ultra Moon"});
-            this.CB_Profile.Location = new System.Drawing.Point(406, 13);
+            this.CB_Profile.Location = new System.Drawing.Point(502, 13);
             this.CB_Profile.Name = "CB_Profile";
             this.CB_Profile.Size = new System.Drawing.Size(87, 21);
             this.CB_Profile.TabIndex = 95;
@@ -5002,7 +5008,7 @@
             // L_Profile
             // 
             this.L_Profile.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.L_Profile.Location = new System.Drawing.Point(336, 16);
+            this.L_Profile.Location = new System.Drawing.Point(432, 16);
             this.L_Profile.Name = "L_Profile";
             this.L_Profile.Size = new System.Drawing.Size(64, 15);
             this.L_Profile.TabIndex = 94;
@@ -5012,7 +5018,7 @@
             // B_AddProfile
             // 
             this.B_AddProfile.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.B_AddProfile.Location = new System.Drawing.Point(502, 13);
+            this.B_AddProfile.Location = new System.Drawing.Point(598, 13);
             this.B_AddProfile.Name = "B_AddProfile";
             this.B_AddProfile.Size = new System.Drawing.Size(20, 21);
             this.B_AddProfile.TabIndex = 96;
@@ -5024,7 +5030,7 @@
             // 
             this.L_TRV.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.L_TRV.AutoSize = true;
-            this.L_TRV.Location = new System.Drawing.Point(874, 17);
+            this.L_TRV.Location = new System.Drawing.Point(970, 17);
             this.L_TRV.Name = "L_TRV";
             this.L_TRV.Size = new System.Drawing.Size(29, 13);
             this.L_TRV.TabIndex = 97;
@@ -5113,7 +5119,7 @@
             // 
             this.TRV.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.TRV.Font = new System.Drawing.Font("Consolas", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.TRV.Location = new System.Drawing.Point(906, 12);
+            this.TRV.Location = new System.Drawing.Point(1002, 12);
             this.TRV.Mask = "A";
             this.TRV.Name = "TRV";
             this.TRV.Size = new System.Drawing.Size(16, 22);
@@ -5127,7 +5133,7 @@
             // 
             this.Seed.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.Seed.Font = new System.Drawing.Font("Consolas", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Seed.Location = new System.Drawing.Point(714, 12);
+            this.Seed.Location = new System.Drawing.Point(810, 12);
             this.Seed.Mask = "AAAAAAAA";
             this.Seed.Name = "Seed";
             this.Seed.Size = new System.Drawing.Size(64, 22);
@@ -5369,7 +5375,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1104, 612);
+            this.ClientSize = new System.Drawing.Size(1200, 612);
             this.Controls.Add(this.TRV);
             this.Controls.Add(this.L_TRV);
             this.Controls.Add(this.B_AddProfile);
@@ -5389,7 +5395,7 @@
             this.Controls.Add(this.RNGMethod);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MainMenuStrip = this.MS_Toolkit;
-            this.MinimumSize = new System.Drawing.Size(1120, 648);
+            this.MinimumSize = new System.Drawing.Size(1216, 648);
             this.Name = "MainForm";
             this.Text = "3DS RNG Tool";
             this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.MainForm_Close);

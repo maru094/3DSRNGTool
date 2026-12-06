@@ -767,6 +767,9 @@ namespace Pk3DSRNGTool
 
             RNGMethod.TabPages[Method].Controls.Add(this.RNGInfo);
             RNGMethod.TabPages[Method].Controls.Add(this.Filters);
+            // ID調整タブは Filter_ID を表示する。共通 Filters を拡幅したため、
+            // 背面の Filters の右端がはみ出して見えないよう非表示にする。
+            Filters.Visible = Method != 4;
             MainRNGEgg.Checked &= Method == 3;
             bool mainrngegg = Method == 3 && (MainRNGEgg.Checked || Gen6);
             RB_FrameRange.Checked = true;
@@ -1753,25 +1756,13 @@ namespace Pk3DSRNGTool
                 return;
             }
             dgv_cluster.Visible = true;
-            // 列見出しの欠け対策。Wild は列幅の再配分を行わないため元の幅のままにする。
-            if (Method == 2)
-            {
-                dgv_cluster.Width = 60;
-                dgv_prv.Width = 20;
-                dgv_synced.Width = 45;
-                dgv_slot.Width = 40;
-                dgv_item.Width = 40;
-                dgv_delay.Width = 40;
-            }
-            else
-            {
-                dgv_cluster.Width = 78;
-                dgv_prv.Width = 40;
-                dgv_synced.Width = 60;
-                dgv_slot.Width = 50;
-                dgv_item.Width = 50;
-                dgv_delay.Width = 44;
-            }
+            // 列見出しの欠け対策。Wild も固定乱数と同じ幅を使う。
+            dgv_cluster.Width = 78;
+            dgv_prv.Width = 40;
+            dgv_synced.Width = 60;
+            dgv_slot.Width = 50;
+            dgv_item.Width = 50;
+            dgv_delay.Width = 44;
             dgv_synced.Visible = Method < 3 && FormPM.Syncable && !IsEvent;
             dgv_gender.Visible =
             dgv_nature.Visible = !IsTransporter;

@@ -86,6 +86,7 @@ Girl=女の子
 Homogeneity=同種間孵化
 ID_Disable=絞り込みを無効
 ID_RE=正規表現
+IgnoreFilters=フィルターを無視
 IsEgg=タマゴ
 L_A=攻撃
 L_Ability=特性
