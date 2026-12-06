@@ -1753,6 +1753,25 @@ namespace Pk3DSRNGTool
                 return;
             }
             dgv_cluster.Visible = true;
+            // 列見出しの欠け対策。Wild は列幅の再配分を行わないため元の幅のままにする。
+            if (Method == 2)
+            {
+                dgv_cluster.Width = 60;
+                dgv_prv.Width = 20;
+                dgv_synced.Width = 45;
+                dgv_slot.Width = 40;
+                dgv_item.Width = 40;
+                dgv_delay.Width = 40;
+            }
+            else
+            {
+                dgv_cluster.Width = 78;
+                dgv_prv.Width = 40;
+                dgv_synced.Width = 60;
+                dgv_slot.Width = 50;
+                dgv_item.Width = 50;
+                dgv_delay.Width = 44;
+            }
             dgv_synced.Visible = Method < 3 && FormPM.Syncable && !IsEvent;
             dgv_gender.Visible =
             dgv_nature.Visible = !IsTransporter;

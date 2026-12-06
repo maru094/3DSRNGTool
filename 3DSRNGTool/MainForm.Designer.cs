@@ -808,7 +808,7 @@
             this.dgv_synced.DataPropertyName = "Sync";
             this.dgv_synced.HeaderText = "同步";
             this.dgv_synced.Name = "dgv_synced";
-            this.dgv_synced.Width = 45;
+            this.dgv_synced.Width = 60;
             // 
             // dgv_hiddenpower
             // 
@@ -834,7 +834,7 @@
             this.dgv_prv.DefaultCellStyle = dataGridViewCellStyle5;
             this.dgv_prv.HeaderText = "PRV";
             this.dgv_prv.Name = "dgv_prv";
-            this.dgv_prv.Width = 20;
+            this.dgv_prv.Width = 40;
             // 
             // dgv_gender
             // 
@@ -858,7 +858,7 @@
             this.dgv_delay.DefaultCellStyle = dataGridViewCellStyle6;
             this.dgv_delay.HeaderText = "延时";
             this.dgv_delay.Name = "dgv_delay";
-            this.dgv_delay.Width = 40;
+            this.dgv_delay.Width = 44;
             // 
             // dgv_slot
             // 
@@ -866,7 +866,7 @@
             this.dgv_slot.HeaderText = "种类";
             this.dgv_slot.Name = "dgv_slot";
             this.dgv_slot.Visible = false;
-            this.dgv_slot.Width = 40;
+            this.dgv_slot.Width = 50;
             // 
             // dgv_Lv
             // 
@@ -897,7 +897,7 @@
             this.dgv_item.HeaderText = "道具";
             this.dgv_item.Name = "dgv_item";
             this.dgv_item.Visible = false;
-            this.dgv_item.Width = 40;
+            this.dgv_item.Width = 50;
             // 
             // dgv_wurmpleevo
             // 
@@ -985,7 +985,7 @@
             this.dgv_cluster.HeaderText = "ClusterWidth";
             this.dgv_cluster.Name = "dgv_cluster";
             this.dgv_cluster.Visible = false;
-            this.dgv_cluster.Width = 60;
+            this.dgv_cluster.Width = 78;
             // 
             // DGVMS
             // 
@@ -4123,8 +4123,8 @@
             // 
             // MinClusterWidth
             // 
-            this.MinClusterWidth.Font = new System.Drawing.Font("Consolas", 7.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.MinClusterWidth.Location = new System.Drawing.Point(225, 58);
+            this.MinClusterWidth.Font = new System.Drawing.Font("Consolas", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.MinClusterWidth.Location = new System.Drawing.Point(193, 230);
             this.MinClusterWidth.Maximum = new decimal(new int[] {
             100000,
             0,
@@ -4136,7 +4136,7 @@
             0,
             0});
             this.MinClusterWidth.Name = "MinClusterWidth";
-            this.MinClusterWidth.Size = new System.Drawing.Size(58, 19);
+            this.MinClusterWidth.Size = new System.Drawing.Size(58, 22);
             this.MinClusterWidth.TabIndex = 104;
             this.MinClusterWidth.Value = new decimal(new int[] {
             1,
@@ -4147,10 +4147,10 @@
             // SortClusterWidth
             // 
             this.SortClusterWidth.AutoSize = false;
-            this.SortClusterWidth.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.SortClusterWidth.Location = new System.Drawing.Point(288, 44);
+            this.SortClusterWidth.Font = new System.Drawing.Font("MS UI Gothic", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.SortClusterWidth.Location = new System.Drawing.Point(193, 200);
             this.SortClusterWidth.Name = "SortClusterWidth";
-            this.SortClusterWidth.Size = new System.Drawing.Size(96, 14);
+            this.SortClusterWidth.Size = new System.Drawing.Size(96, 16);
             this.SortClusterWidth.TabIndex = 105;
             this.SortClusterWidth.Text = "Sort by width";
             this.SortClusterWidth.UseVisualStyleBackColor = true;
@@ -4158,7 +4158,7 @@
             // L_MinClusterWidth
             // 
             this.L_MinClusterWidth.AutoSize = true;
-            this.L_MinClusterWidth.Location = new System.Drawing.Point(225, 44);
+            this.L_MinClusterWidth.Location = new System.Drawing.Point(193, 217);
             this.L_MinClusterWidth.Name = "L_MinClusterWidth";
             this.L_MinClusterWidth.Size = new System.Drawing.Size(52, 13);
             this.L_MinClusterWidth.TabIndex = 103;
@@ -4537,7 +4537,7 @@
             // IgnoreFilters
             // 
             this.IgnoreFilters.AutoSize = true;
-            this.IgnoreFilters.Location = new System.Drawing.Point(290, 248);
+            this.IgnoreFilters.Location = new System.Drawing.Point(290, 253);
             this.IgnoreFilters.Name = "IgnoreFilters";
             this.IgnoreFilters.Size = new System.Drawing.Size(74, 17);
             this.IgnoreFilters.TabIndex = 51;
@@ -4635,7 +4635,7 @@
             // ShowStats
             // 
             this.ShowStats.AutoSize = true;
-            this.ShowStats.Location = new System.Drawing.Point(193, 248);
+            this.ShowStats.Location = new System.Drawing.Point(193, 253);
             this.ShowStats.Name = "ShowStats";
             this.ShowStats.Size = new System.Drawing.Size(86, 17);
             this.ShowStats.TabIndex = 75;
