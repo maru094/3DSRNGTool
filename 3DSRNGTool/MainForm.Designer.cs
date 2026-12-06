@@ -4123,8 +4123,8 @@
             // 
             // MinClusterWidth
             // 
-            this.MinClusterWidth.Font = new System.Drawing.Font("Consolas", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.MinClusterWidth.Location = new System.Drawing.Point(328, 44);
+            this.MinClusterWidth.Font = new System.Drawing.Font("Consolas", 7.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.MinClusterWidth.Location = new System.Drawing.Point(225, 58);
             this.MinClusterWidth.Maximum = new decimal(new int[] {
             100000,
             0,
@@ -4136,7 +4136,7 @@
             0,
             0});
             this.MinClusterWidth.Name = "MinClusterWidth";
-            this.MinClusterWidth.Size = new System.Drawing.Size(52, 22);
+            this.MinClusterWidth.Size = new System.Drawing.Size(58, 19);
             this.MinClusterWidth.TabIndex = 104;
             this.MinClusterWidth.Value = new decimal(new int[] {
             1,
@@ -4146,10 +4146,11 @@
             // 
             // SortClusterWidth
             // 
-            this.SortClusterWidth.AutoSize = true;
-            this.SortClusterWidth.Location = new System.Drawing.Point(270, 67);
+            this.SortClusterWidth.AutoSize = false;
+            this.SortClusterWidth.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.SortClusterWidth.Location = new System.Drawing.Point(288, 44);
             this.SortClusterWidth.Name = "SortClusterWidth";
-            this.SortClusterWidth.Size = new System.Drawing.Size(91, 17);
+            this.SortClusterWidth.Size = new System.Drawing.Size(96, 14);
             this.SortClusterWidth.TabIndex = 105;
             this.SortClusterWidth.Text = "Sort by width";
             this.SortClusterWidth.UseVisualStyleBackColor = true;
@@ -4157,9 +4158,9 @@
             // L_MinClusterWidth
             // 
             this.L_MinClusterWidth.AutoSize = true;
-            this.L_MinClusterWidth.Location = new System.Drawing.Point(270, 47);
+            this.L_MinClusterWidth.Location = new System.Drawing.Point(225, 44);
             this.L_MinClusterWidth.Name = "L_MinClusterWidth";
-            this.L_MinClusterWidth.Size = new System.Drawing.Size(55, 13);
+            this.L_MinClusterWidth.Size = new System.Drawing.Size(52, 13);
             this.L_MinClusterWidth.TabIndex = 103;
             this.L_MinClusterWidth.Text = "Min width";
             // 
